@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    body{
+      background-image:url("img/freedom.png") ;
+        background-size: cover;
+        
+    }
+    .heading {
+        text-align: center;
+        color: #211354;
+    }
+    .container {
+        width: 500px;
+        margin: 50px auto;
+        background: rgba(177, 174, 174, 0.5);
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    }
+    .form_group input{
+        width: 90%;
+        padding: 10px  10px  ;
+        margin: 10px  10px ;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+    }
+    .form_checkbox button{
+        width: 95%;
+        padding: 10px  10px  ;
+        margin: 10px  10px ;
+        border: none;
+        border-radius: 5px;
+        background-color: #3c1a7b;
+        color: white;
+        font-size: 16px;
+        cursor: pointer;
+    }
+    .login{
+        text-align: center;
+        margin-top: 10px;
+       
+    }
+    .login a{
+        text-decoration: none;
+        color: #06386d;
+    }
+
+    </style>
+</head>
+
+<body>
+    <form class="container" action="./index.html" >
+        <h1 class="heading">Signup</h1>
+        <div class="form_group">
+            <input type="text" name="username" placeholder="Enter your name">
+        </div>
+            
+        <div class="form_group">
+            <input type="email" name="email" placeholder="Enter your email">
+        </div>
+        <div class="form_group">
+            <input type="password" name="password" placeholder="Enter your password">
+        </div>
+        <div class="form_group">
+            <input type="password" name="confirm_password" placeholder="Confirm your password">
+        </div>
+        <div class="form_checkbox">
+            <button>Signup</button>
+        </div>
+        <div class="login">
+            <p>Already have an account?<a href="./index.html"> Login here.</a></p>
+        </div>
+    </form>
+</body>
+
+</html>

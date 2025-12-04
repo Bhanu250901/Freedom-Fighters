@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    body{
+    background-image: url("img/freedom.png");
+    background-size: cover;
+    background-attachment: fixed;
+
+   
+    display: flex;
+    justify-content: center;  
+    align-items: center;       
+    min-height: 100vh;
+    margin: 0;
+}
+        .form_group input{
+            width: 90%;
+            padding: 10px  10px  ;
+            margin: 7px 5px  ;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        .form_group{
+            margin-bottom: 15px;
+        }
+        .form_control{
+            display: flex;
+            align-items: center;
+            width: 90%;
+            margin: 10px  10px ;
+        }
+        .form_control a{
+            margin-left: auto;
+            text-decoration: none;
+            color: #06386d;
+        }
+        .heading{
+            text-align: center;
+            color: #211354;
+        }
+        .container {
+            width: 500px;
+            height: auto;
+            margin: 50px auto 50px;
+            background: rgba(177, 174, 174, 0.5);
+            padding: 10px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+        }
+        .form_checkbox button{
+            width: 95%;
+            padding: 10px  10px  ;
+            margin: 10px  10px ;
+            border: none;
+            border-radius: 5px;
+            background-color: #3c1a7b;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+
+    </style>
+</head>
+<body>
+    <form class="container" action="./biography.html">
+    <h1 class="heading">Login</h1>
+    <div class="form_group">
+        <input type="email" name="email" placeholder="Enter your email" >
+    </div>
+    <div class="form_group">
+        <input type="password" name="password" placeholder="Enter your password" >
+     </div>
+    <div class="form_control">
+        <input type="checkbox" name="remember_me"  > Remember Me
+        <a href="./signup.html">Forget Password?</a>
+    </div>
+    <div class="form_checkbox">
+       <button>Login</button>
+</div>
+    </form>
+</body>
+</html>
